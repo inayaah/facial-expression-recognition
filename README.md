@@ -99,19 +99,7 @@ Happy is the easiest class (F1 0.78). Sad, angry and neutral are often confused 
 
 **Live webcam app:** detects every face in each frame (OpenCV Haar cascade), crops it, and classifies it with an int8 CNN (v3 by default since Part 4; v2 before). Each face gets a coloured box, a label and probability bars. Predictions are smoothed over recent frames so the label does not flicker, and low-confidence faces are shown as *uncertain*. On the laptop above, one 640×480 frame (detection + classification) takes about 9 ms with two faces in view, so the webcam's frame rate is the limit. Nothing is recorded or saved.
 
-**Pipeline for each webcam frame:**
-
-```mermaid
-flowchart LR
-    A["Webcam frame<br/>640×480"] --> B["Grayscale"]
-    B --> C["Face detection<br/>Haar cascade,<br/>half resolution"]
-    C --> D["Square crop<br/>+10 % margin,<br/>resize to 48×48"]
-    D --> E["int8 CNN, 152 KB<br/>face + mirror image<br/>(flip-TTA)"]
-    E --> F["Smoothing<br/>per face over frames<br/>(EMA, α = 0.35)"]
-    F --> G{"Top probability<br/>≥ 0.45?"}
-    G -- yes --> H["Label + box<br/>+ probability bars"]
-    G -- no --> I["Shown as<br/>uncertain"]
-```
+<p align="center"><img src="docs/figures/live_pipeline.png" alt="Live webcam pipeline: webcam frame, grayscale, Haar face detection, crop and resize to 48x48, int8 CNN with flip-TTA, smoothing, label or uncertain" width="900" /></p>
 
 ```bash
 python src/live_webcam.py                    # webcam 0, v3 int8 model; press q to quit
