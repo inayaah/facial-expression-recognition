@@ -1,0 +1,29 @@
+{
+  "description": "Tiny CNN v2 after post-training static int8 quantization (fbgemm), flip-TTA",
+  "tuning_on_publictest": {
+    "public_acc_tta_after_quantization": 0.7407
+  },
+  "private": {
+    "accuracy": 0.7494208494208494,
+    "macro_f1": 0.7273387339170961,
+    "per_class_f1": {
+      "angry": 0.7104984093319194,
+      "happy": 0.89505830094392,
+      "sad": 0.5974729241877257,
+      "neutral": 0.7063253012048193
+    }
+  },
+  "private_without_tta": {
+    "accuracy": 0.7301158301158301,
+    "macro_f1": 0.706596529857387,
+    "per_class_f1": {
+      "angry": 0.6912539515279241,
+      "happy": 0.8855721393034826,
+      "sad": 0.5753176043557169,
+      "neutral": 0.6742424242424242
+    }
+  },
+  "size_bytes": 151677,
+  "latency_ms": 1.3554499892052263,
+  "train_seconds": null
+}

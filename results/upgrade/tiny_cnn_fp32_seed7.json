@@ -137,6 +137,6 @@
     }
   },
   "size_bytes": 253013,
-  "latency_ms": 1.0866500088013709,
+  "latency_ms": 0.8480999968014657,
   "train_seconds": 375.9
 }

@@ -19,6 +19,8 @@ ROWS = [
     ("linear_hog", "HOG + linear SVM"),
     ("tiny_cnn_fp32", "Tiny CNN, float32 (3 seeds)"),
     ("tiny_cnn_int8", "Tiny CNN, int8 (3 seeds)"),
+    ("tiny_cnn_v2_fp32", "Tiny CNN v2 + flip-TTA, float32 (3 seeds)"),
+    ("tiny_cnn_v2_int8", "Tiny CNN v2 + flip-TTA, int8 (3 seeds)"),
 ]
 
 
@@ -48,7 +50,9 @@ for key, label in ROWS:
 note = ("\n*Median time to classify one pre-cropped 48×48 face (features + model), "
         "single CPU thread, 200 runs, on the author's laptop. Face detection is not included.\n"
         "All settings were chosen on PublicTest; PrivateTest was used once per model. "
-        "CNN rows are the mean ± standard deviation of 3 training seeds (42, 7, 123).\n")
+        "CNN rows are the mean ± standard deviation of 3 training seeds (42, 7, 123).\n"
+        "v2 rows average each face with its mirror image (flip-TTA), so their time covers 2 forward passes. "
+        "CNN times were re-measured one model at a time (upgrade/retime_cnn.py).\n")
 (OUT / "RESULTS.md").write_text("\n".join(lines) + "\n" + note, encoding="utf-8")
 print("\n".join(lines) + note)
 
@@ -57,14 +61,15 @@ for label, size, acc, key in points:
     color = "#d62728" if key.startswith("tiny_cnn") else ("#555555" if key == "baseline" else "#1f77b4")
     ax.scatter(size, acc, s=70, color=color, zorder=3)
     off = {"baseline": (4, -16), "pca_rbf": (-40, 10), "rbf_hoglbp": (-60, 9),
-           "tiny_cnn_fp32": (8, -12), "tiny_cnn_int8": (-20, 9)}.get(key, (6, 4))
-    ax.annotate(label.replace(" (3 seeds)", "").replace(" (course project)", " (original)").replace("Original: ", ""),
+           "tiny_cnn_fp32": (8, -12), "tiny_cnn_int8": (-20, 9),
+           "tiny_cnn_v2_fp32": (8, -12), "tiny_cnn_v2_int8": (-20, 9)}.get(key, (6, 4))
+    ax.annotate(label.replace(" (3 seeds)", "").replace(" + flip-TTA", "").replace(" (course project)", " (original)").replace("Original: ", ""),
                 (size, acc), textcoords="offset points", xytext=off, fontsize=8,
                 ha="right" if key == "baseline" else "left")
 ax.set_xscale("log")
 ax.set_xlabel("Model file size (MB, log scale)")
 ax.set_ylabel("PrivateTest accuracy (%)")
-ax.set_ylim(51.5, 73.5)
+ax.set_ylim(51.5, 77.5)
 ax.set_title("Accuracy vs model size (4-class FER-2013)")
 ax.axvline(1.0, color="#999999", ls="--", lw=1)
 ax.text(1.05, ax.get_ylim()[0] + 0.5, "≈1 MB: typical MCU flash", fontsize=8, color="#666666")
