@@ -17,6 +17,8 @@ The project has four parts:
 
 *Demo of the live webcam app's pipeline (face detection, v3 int8 model, smoothing) on four **AI-generated faces (no real person)**, used instead of a real webcam recording for privacy. Results are shown as they came: all four are correct. Happy (95 %), neutral (88 %) and angry (68 %) are clear; sad (53 %) is the closest call, with neutral second. In the earlier v2 version of this demo, the same photos gave happy 93 %, neutral 52 %, sad 81 % and angry 54 %.*
 
+<p align="center"><img src="docs/figures/live_pipeline.png" alt="Live webcam pipeline: webcam frame, grayscale, Haar face detection, crop and resize to 48x48, int8 CNN with flip-TTA, smoothing, label or uncertain" width="900" /></p>
+
 ## Results
 
 All settings were chosen on **PublicTest**; **PrivateTest** was used once per final model.
@@ -99,7 +101,6 @@ Happy is the easiest class (F1 0.78). Sad, angry and neutral are often confused 
 
 **Live webcam app:** detects every face in each frame (OpenCV Haar cascade), crops it, and classifies it with an int8 CNN (v3 by default since Part 4; v2 before). Each face gets a coloured box, a label and probability bars. Predictions are smoothed over recent frames so the label does not flicker, and low-confidence faces are shown as *uncertain*. On the laptop above, one 640×480 frame (detection + classification) takes about 9 ms with two faces in view, so the webcam's frame rate is the limit. Nothing is recorded or saved.
 
-<p align="center"><img src="docs/figures/live_pipeline.png" alt="Live webcam pipeline: webcam frame, grayscale, Haar face detection, crop and resize to 48x48, int8 CNN with flip-TTA, smoothing, label or uncertain" width="900" /></p>
 
 ```bash
 python src/live_webcam.py                    # webcam 0, v3 int8 model; press q to quit
