@@ -7,7 +7,7 @@ The project has four parts:
 1. **Original system (Sep 2026):** HOG features + RBF-SVM with a Gradio web app for uploaded or webcam photos. **62.66 %** accuracy on PrivateTest.
 2. **Edge-AI upgrade (Dec 2026):** the original model is accurate enough but **132 MB**, far too large for an embedded device. Six alternatives were compared under the same protocol. A **tiny CNN quantized to 8-bit** reaches **71.2 %** with a **75 KB** model, **1,767× smaller** and about **27× faster**.
 3. **Stronger model + live webcam (Dec 2026):** a slightly wider CNN (v2) with stronger augmentation and mirror-image averaging reaches **74.8 %** (+12.1 points over the original) with a **152 KB** int8 model, and a live webcam app labels every face in real time.
-4. **Cleaner labels (Dec 2026):** the same network trained on [FER+](https://github.com/microsoft/FERPlus), where 10 people voted on every face (v3). Measured against those votes it reaches **85.6 %** (v2: 74.0 %), but against the original single labels it drops to 68.8 %, because the two label sets agree on only 75 % of test faces. The live app now uses v3.
+4. **Cleaner labels (Dec 2026):** the same network trained on [FER+](https://github.com/microsoft/FERPlus), where 10 people voted on every face (v3). Measured against those votes the int8 model reaches **85.5 %** (v2: 74.0 %), but against the original single labels it drops to 68.8 %, because the two label sets agree on only 75 % of test faces. The live app now uses v3.
 
 <p align="center"><img src="results/upgrade/accuracy_vs_size.png" alt="Accuracy versus model size" width="680" /></p>
 
@@ -15,7 +15,7 @@ The project has four parts:
 
 <p align="center"><img src="docs/figures/demo.gif" alt="Demo: the live app labelling four AI-generated faces" width="400" /></p>
 
-*Demo of the live webcam app's pipeline (face detection, v3 int8 model, smoothing) on four **AI-generated faces (no real person)**, used instead of a real webcam recording for privacy. Results are shown as they came: all four are correct. Happy (95 %), neutral (88 %) and angry (68 %) are clear; sad (53 %) is the closest call, with neutral second. With v2 the same photos gave happy 93 %, neutral 53 %, sad 74 % and angry 64 %.*
+*Demo of the live webcam app's pipeline (face detection, v3 int8 model, smoothing) on four **AI-generated faces (no real person)**, used instead of a real webcam recording for privacy. Results are shown as they came: all four are correct. Happy (95 %), neutral (88 %) and angry (68 %) are clear; sad (53 %) is the closest call, with neutral second. In the earlier v2 version of this demo, the same photos gave happy 93 %, neutral 52 %, sad 81 % and angry 54 %.*
 
 ## Results
 
