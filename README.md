@@ -12,6 +12,10 @@ The project has three parts:
 
 > **Scope.** The system classifies the expression visible in a single image. It does not measure a person's actual emotions, mood or personality.
 
+<p align="center"><img src="docs/figures/demo.gif" alt="Demo: the live app labelling four AI-generated faces" width="400" /></p>
+
+*Demo of the live webcam app's pipeline (face detection, v2 int8 model, smoothing) on four **AI-generated faces (no real person)**, used instead of a real webcam recording for privacy. Results are shown as they came: all four are correct. Happy (93 %) and sad (81 %) are confident; neutral (52 %) and angry (54 %, with sad close at 41 %) are closer calls, matching the confusions seen on the test set.*
+
 ## Results
 
 All settings were chosen on **PublicTest**; **PrivateTest** was used once per final model.
