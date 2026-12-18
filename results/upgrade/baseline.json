@@ -1,0 +1,17 @@
+{
+  "description": "Original course model: HOG + RBF SVM (C=2, 18,186 support vectors), sigmoid-calibrated",
+  "tuning_on_publictest": "C in {0.5,1,2,5,10} -> 2 (PublicTest 0.6297)",
+  "private": {
+    "accuracy": 0.6266409266409266,
+    "macro_f1": 0.596041681810932,
+    "per_class_f1": {
+      "angry": 0.5105386416861827,
+      "happy": 0.7817796610169492,
+      "sad": 0.5012658227848101,
+      "neutral": 0.5905826017557861
+    }
+  },
+  "size_bytes": 131909629,
+  "latency_ms": 14.10789997316897,
+  "train_seconds": null
+}

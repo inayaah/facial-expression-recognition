@@ -1,0 +1,42 @@
+{
+  "description": "HOG -> PCA 128 + RBF SVM (C=2, 17495 support vectors)",
+  "tuning_on_publictest": [
+    {
+      "pca_dims": 64,
+      "C": 2,
+      "public_acc": 0.6182,
+      "n_support": 16979
+    },
+    {
+      "pca_dims": 64,
+      "C": 5,
+      "public_acc": 0.6007,
+      "n_support": 17292
+    },
+    {
+      "pca_dims": 128,
+      "C": 2,
+      "public_acc": 0.6281,
+      "n_support": 17495
+    },
+    {
+      "pca_dims": 128,
+      "C": 5,
+      "public_acc": 0.6213,
+      "n_support": 17994
+    }
+  ],
+  "private": {
+    "accuracy": 0.623938223938224,
+    "macro_f1": 0.594493431547335,
+    "per_class_f1": {
+      "angry": 0.5230769230769231,
+      "happy": 0.7879440258342304,
+      "sad": 0.48738033072236725,
+      "neutral": 0.5795724465558195
+    }
+  },
+  "size_bytes": 19315065,
+  "latency_ms": 3.1577000045217574,
+  "train_seconds": 65.6
+}

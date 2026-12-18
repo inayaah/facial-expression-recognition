@@ -1,0 +1,30 @@
+{
+  "description": "HOG+LBP + RBF SVM (C=2, 18226 support vectors)",
+  "tuning_on_publictest": [
+    {
+      "pca_dims": null,
+      "C": 2,
+      "public_acc": 0.6289,
+      "n_support": 18226
+    },
+    {
+      "pca_dims": null,
+      "C": 5,
+      "public_acc": 0.6262,
+      "n_support": 18620
+    }
+  ],
+  "private": {
+    "accuracy": 0.633976833976834,
+    "macro_f1": 0.6063419362631298,
+    "per_class_f1": {
+      "angry": 0.5286839145106862,
+      "happy": 0.7965084560829242,
+      "sad": 0.5091210613598673,
+      "neutral": 0.5910543130990416
+    }
+  },
+  "size_bytes": 184698281,
+  "latency_ms": 17.34200000646524,
+  "train_seconds": 922.6
+}

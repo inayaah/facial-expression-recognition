@@ -1,0 +1,142 @@
+{
+  "description": "Tiny CNN, float32 (60,660 parameters, best epoch 27 of 30)",
+  "tuning_on_publictest": {
+    "best_epoch": 27,
+    "best_public_acc": 0.6979,
+    "history": [
+      {
+        "epoch": 1,
+        "public_acc": 0.3635
+      },
+      {
+        "epoch": 2,
+        "public_acc": 0.3608
+      },
+      {
+        "epoch": 3,
+        "public_acc": 0.484
+      },
+      {
+        "epoch": 4,
+        "public_acc": 0.4432
+      },
+      {
+        "epoch": 5,
+        "public_acc": 0.484
+      },
+      {
+        "epoch": 6,
+        "public_acc": 0.4695
+      },
+      {
+        "epoch": 7,
+        "public_acc": 0.5145
+      },
+      {
+        "epoch": 8,
+        "public_acc": 0.5717
+      },
+      {
+        "epoch": 9,
+        "public_acc": 0.5759
+      },
+      {
+        "epoch": 10,
+        "public_acc": 0.5313
+      },
+      {
+        "epoch": 11,
+        "public_acc": 0.4916
+      },
+      {
+        "epoch": 12,
+        "public_acc": 0.5778
+      },
+      {
+        "epoch": 13,
+        "public_acc": 0.611
+      },
+      {
+        "epoch": 14,
+        "public_acc": 0.545
+      },
+      {
+        "epoch": 15,
+        "public_acc": 0.5431
+      },
+      {
+        "epoch": 16,
+        "public_acc": 0.6205
+      },
+      {
+        "epoch": 17,
+        "public_acc": 0.6602
+      },
+      {
+        "epoch": 18,
+        "public_acc": 0.6228
+      },
+      {
+        "epoch": 19,
+        "public_acc": 0.622
+      },
+      {
+        "epoch": 20,
+        "public_acc": 0.6289
+      },
+      {
+        "epoch": 21,
+        "public_acc": 0.6209
+      },
+      {
+        "epoch": 22,
+        "public_acc": 0.6732
+      },
+      {
+        "epoch": 23,
+        "public_acc": 0.669
+      },
+      {
+        "epoch": 24,
+        "public_acc": 0.6957
+      },
+      {
+        "epoch": 25,
+        "public_acc": 0.6907
+      },
+      {
+        "epoch": 26,
+        "public_acc": 0.693
+      },
+      {
+        "epoch": 27,
+        "public_acc": 0.6979
+      },
+      {
+        "epoch": 28,
+        "public_acc": 0.6953
+      },
+      {
+        "epoch": 29,
+        "public_acc": 0.6972
+      },
+      {
+        "epoch": 30,
+        "public_acc": 0.6979
+      }
+    ]
+  },
+  "private": {
+    "accuracy": 0.7104247104247104,
+    "macro_f1": 0.6859172789943282,
+    "per_class_f1": {
+      "angry": 0.6317016317016317,
+      "happy": 0.8727876106194691,
+      "sad": 0.5828571428571429,
+      "neutral": 0.656322730799069
+    }
+  },
+  "size_bytes": 253013,
+  "latency_ms": 1.0866500088013709,
+  "train_seconds": 375.9
+}

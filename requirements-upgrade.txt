@@ -1,0 +1,4 @@
+# Extra package for the edge-AI upgrade (tiny CNN + int8 quantization).
+# CPU build: pip install torch --index-url https://download.pytorch.org/whl/cpu
+-r requirements.txt
+torch

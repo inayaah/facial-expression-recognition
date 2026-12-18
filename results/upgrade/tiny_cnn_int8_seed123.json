@@ -1,0 +1,19 @@
+{
+  "description": "Same tiny CNN after post-training static int8 quantization (fbgemm, 1,000 calibration images)",
+  "tuning_on_publictest": {
+    "public_acc_after_quantization": 0.6895
+  },
+  "private": {
+    "accuracy": 0.7111969111969112,
+    "macro_f1": 0.6860385773807035,
+    "per_class_f1": {
+      "angry": 0.6422222222222222,
+      "happy": 0.8771929824561403,
+      "sad": 0.5797827903091061,
+      "neutral": 0.6449563145353455
+    }
+  },
+  "size_bytes": 74775,
+  "latency_ms": 0.6217499903868884,
+  "train_seconds": null
+}

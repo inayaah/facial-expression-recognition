@@ -1,0 +1,68 @@
+{
+  "description": "HOG+LBP + linear SVM (C=0.03, flip augmentation=on)",
+  "tuning_on_publictest": [
+    {
+      "flip": false,
+      "C": 0.001,
+      "public_acc": 0.54
+    },
+    {
+      "flip": false,
+      "C": 0.003,
+      "public_acc": 0.5378
+    },
+    {
+      "flip": false,
+      "C": 0.01,
+      "public_acc": 0.5393
+    },
+    {
+      "flip": false,
+      "C": 0.03,
+      "public_acc": 0.5378
+    },
+    {
+      "flip": false,
+      "C": 0.1,
+      "public_acc": 0.5351
+    },
+    {
+      "flip": true,
+      "C": 0.001,
+      "public_acc": 0.5404
+    },
+    {
+      "flip": true,
+      "C": 0.003,
+      "public_acc": 0.5435
+    },
+    {
+      "flip": true,
+      "C": 0.01,
+      "public_acc": 0.5439
+    },
+    {
+      "flip": true,
+      "C": 0.03,
+      "public_acc": 0.5446
+    },
+    {
+      "flip": true,
+      "C": 0.1,
+      "public_acc": 0.5435
+    }
+  ],
+  "private": {
+    "accuracy": 0.5567567567567567,
+    "macro_f1": 0.5182325546774298,
+    "per_class_f1": {
+      "angry": 0.4059633027522936,
+      "happy": 0.7142134547293879,
+      "sad": 0.4249084249084249,
+      "neutral": 0.5278450363196125
+    }
+  },
+  "size_bytes": 71741,
+  "latency_ms": 2.599699975689873,
+  "train_seconds": 163.5
+}
