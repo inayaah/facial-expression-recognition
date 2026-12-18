@@ -1,0 +1,10 @@
+# Dataset (not redistributed; see README) and caches
+data/
+# Large trained models: recreate with src/train.py / upgrade/classical.py
+models/*.joblib
+models/upgrade/*.joblib
+models/upgrade/*_seed*.pt
+# Python
+.venv/
+__pycache__/
+*.pyc

@@ -1,0 +1,7 @@
+Confusion Matrix (rows=actual, cols=predicted)
+Classes: ['angry', 'happy', 'sad', 'neutral']
+
+[[218  89 104  80]
+ [ 29 738  63  49]
+ [ 76  93 297 128]
+ [ 40  89 127 370]]

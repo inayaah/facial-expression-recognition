@@ -1,0 +1,23 @@
+Loading filtered dataset...
+Building splits and extracting HOG features (this may take a few minutes)...
+  Training: 21005 images -> extracting HOG features...
+  PublicTest: 2622 images -> extracting HOG features...
+  PrivateTest: 2590 images -> extracting HOG features...
+
+Feature vector length: 900
+
+Tuning C on PublicTest split (RBF SVM, full training data):
+  C=0.5     -> PublicTest accuracy: 0.5858
+  C=1       -> PublicTest accuracy: 0.6053
+  C=2       -> PublicTest accuracy: 0.6297
+  C=5       -> PublicTest accuracy: 0.6259
+  C=10      -> PublicTest accuracy: 0.6262
+
+Best C: 2 (PublicTest accuracy: 0.6297)
+
+Calibrating best base model on PublicTest (FrozenEstimator)...
+Final PrivateTest accuracy (calibrated): 0.6266
+
+Saved model to models/svm_model.joblib
+Saved scaler to models/scaler.joblib
+Saved params to models/hog_params.joblib

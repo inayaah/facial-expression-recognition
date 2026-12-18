@@ -1,0 +1,11 @@
+# Original HOG + SVM pipeline and Gradio app
+numpy
+pandas
+opencv-python==4.10.0.84
+scikit-image
+scikit-learn>=1.6
+joblib
+gradio
+matplotlib
+Pillow
+pyarrow
