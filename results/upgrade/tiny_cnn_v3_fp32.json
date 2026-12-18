@@ -1,0 +1,273 @@
+{
+  "description": "Tiny CNN v3 (v2 network, FER+ vote-distribution labels), float32, flip-TTA (135,916 parameters, best epoch 53 of 60)",
+  "tuning_on_publictest": {
+    "best_epoch": 53,
+    "best_public_ferplus_acc_tta": 0.8574,
+    "history": [
+      {
+        "epoch": 1,
+        "public_ferplus_acc_tta": 0.4832
+      },
+      {
+        "epoch": 2,
+        "public_ferplus_acc_tta": 0.5833
+      },
+      {
+        "epoch": 3,
+        "public_ferplus_acc_tta": 0.5193
+      },
+      {
+        "epoch": 4,
+        "public_ferplus_acc_tta": 0.6431
+      },
+      {
+        "epoch": 5,
+        "public_ferplus_acc_tta": 0.6052
+      },
+      {
+        "epoch": 6,
+        "public_ferplus_acc_tta": 0.711
+      },
+      {
+        "epoch": 7,
+        "public_ferplus_acc_tta": 0.6063
+      },
+      {
+        "epoch": 8,
+        "public_ferplus_acc_tta": 0.4224
+      },
+      {
+        "epoch": 9,
+        "public_ferplus_acc_tta": 0.6215
+      },
+      {
+        "epoch": 10,
+        "public_ferplus_acc_tta": 0.6954
+      },
+      {
+        "epoch": 11,
+        "public_ferplus_acc_tta": 0.705
+      },
+      {
+        "epoch": 12,
+        "public_ferplus_acc_tta": 0.7471
+      },
+      {
+        "epoch": 13,
+        "public_ferplus_acc_tta": 0.7708
+      },
+      {
+        "epoch": 14,
+        "public_ferplus_acc_tta": 0.7726
+      },
+      {
+        "epoch": 15,
+        "public_ferplus_acc_tta": 0.7856
+      },
+      {
+        "epoch": 16,
+        "public_ferplus_acc_tta": 0.7994
+      },
+      {
+        "epoch": 17,
+        "public_ferplus_acc_tta": 0.7534
+      },
+      {
+        "epoch": 18,
+        "public_ferplus_acc_tta": 0.7945
+      },
+      {
+        "epoch": 19,
+        "public_ferplus_acc_tta": 0.7945
+      },
+      {
+        "epoch": 20,
+        "public_ferplus_acc_tta": 0.781
+      },
+      {
+        "epoch": 21,
+        "public_ferplus_acc_tta": 0.8108
+      },
+      {
+        "epoch": 22,
+        "public_ferplus_acc_tta": 0.6583
+      },
+      {
+        "epoch": 23,
+        "public_ferplus_acc_tta": 0.8005
+      },
+      {
+        "epoch": 24,
+        "public_ferplus_acc_tta": 0.7545
+      },
+      {
+        "epoch": 25,
+        "public_ferplus_acc_tta": 0.8129
+      },
+      {
+        "epoch": 26,
+        "public_ferplus_acc_tta": 0.8168
+      },
+      {
+        "epoch": 27,
+        "public_ferplus_acc_tta": 0.8192
+      },
+      {
+        "epoch": 28,
+        "public_ferplus_acc_tta": 0.8072
+      },
+      {
+        "epoch": 29,
+        "public_ferplus_acc_tta": 0.7941
+      },
+      {
+        "epoch": 30,
+        "public_ferplus_acc_tta": 0.8104
+      },
+      {
+        "epoch": 31,
+        "public_ferplus_acc_tta": 0.8366
+      },
+      {
+        "epoch": 32,
+        "public_ferplus_acc_tta": 0.8228
+      },
+      {
+        "epoch": 33,
+        "public_ferplus_acc_tta": 0.8178
+      },
+      {
+        "epoch": 34,
+        "public_ferplus_acc_tta": 0.8224
+      },
+      {
+        "epoch": 35,
+        "public_ferplus_acc_tta": 0.8175
+      },
+      {
+        "epoch": 36,
+        "public_ferplus_acc_tta": 0.804
+      },
+      {
+        "epoch": 37,
+        "public_ferplus_acc_tta": 0.8468
+      },
+      {
+        "epoch": 38,
+        "public_ferplus_acc_tta": 0.8429
+      },
+      {
+        "epoch": 39,
+        "public_ferplus_acc_tta": 0.8401
+      },
+      {
+        "epoch": 40,
+        "public_ferplus_acc_tta": 0.8468
+      },
+      {
+        "epoch": 41,
+        "public_ferplus_acc_tta": 0.8447
+      },
+      {
+        "epoch": 42,
+        "public_ferplus_acc_tta": 0.85
+      },
+      {
+        "epoch": 43,
+        "public_ferplus_acc_tta": 0.8238
+      },
+      {
+        "epoch": 44,
+        "public_ferplus_acc_tta": 0.8493
+      },
+      {
+        "epoch": 45,
+        "public_ferplus_acc_tta": 0.85
+      },
+      {
+        "epoch": 46,
+        "public_ferplus_acc_tta": 0.8536
+      },
+      {
+        "epoch": 47,
+        "public_ferplus_acc_tta": 0.8398
+      },
+      {
+        "epoch": 48,
+        "public_ferplus_acc_tta": 0.8479
+      },
+      {
+        "epoch": 49,
+        "public_ferplus_acc_tta": 0.8521
+      },
+      {
+        "epoch": 50,
+        "public_ferplus_acc_tta": 0.8525
+      },
+      {
+        "epoch": 51,
+        "public_ferplus_acc_tta": 0.8525
+      },
+      {
+        "epoch": 52,
+        "public_ferplus_acc_tta": 0.8525
+      },
+      {
+        "epoch": 53,
+        "public_ferplus_acc_tta": 0.8574
+      },
+      {
+        "epoch": 54,
+        "public_ferplus_acc_tta": 0.8567
+      },
+      {
+        "epoch": 55,
+        "public_ferplus_acc_tta": 0.8567
+      },
+      {
+        "epoch": 56,
+        "public_ferplus_acc_tta": 0.8571
+      },
+      {
+        "epoch": 57,
+        "public_ferplus_acc_tta": 0.8557
+      },
+      {
+        "epoch": 58,
+        "public_ferplus_acc_tta": 0.8553
+      },
+      {
+        "epoch": 59,
+        "public_ferplus_acc_tta": 0.8553
+      },
+      {
+        "epoch": 60,
+        "public_ferplus_acc_tta": 0.8557
+      }
+    ]
+  },
+  "private": {
+    "accuracy": 0.6880308880308881,
+    "macro_f1": 0.6421150612774181,
+    "per_class_f1": {
+      "angry": 0.616643929058663,
+      "happy": 0.916056338028169,
+      "sad": 0.41686746987951806,
+      "neutral": 0.6188925081433225
+    }
+  },
+  "private_ferplus": {
+    "accuracy": 0.8575488454706928,
+    "macro_f1": 0.8215827338181007,
+    "per_class_f1": {
+      "angry": 0.8355704697986577,
+      "happy": 0.9334061135371179,
+      "sad": 0.6500691562932227,
+      "neutral": 0.8672851956434046
+    }
+  },
+  "size_bytes": 554485,
+  "latency_ms": 2.9610499914269894,
+  "train_seconds": 5016.6,
+  "latency_note": "same network as v2; timed side by side with v2 the difference was within noise, so v2's quiet-machine time is used"
+}

@@ -1,0 +1,23 @@
+{
+  "description": "Tiny CNN v2 (trained on original labels), float32, flip-TTA, scored on both label sets",
+  "private": {
+    "accuracy": 0.747104247104247,
+    "macro_f1": 0.7258320447822254,
+    "per_class_f1": {
+      "angry": 0.6889848812095032,
+      "happy": 0.8944099378881988,
+      "sad": 0.6193433895297249,
+      "neutral": 0.700589970501475
+    }
+  },
+  "private_ferplus": {
+    "accuracy": 0.7442273534635879,
+    "macro_f1": 0.7202107643575595,
+    "per_class_f1": {
+      "angry": 0.7038413878562577,
+      "happy": 0.9067982456140351,
+      "sad": 0.5625587958607714,
+      "neutral": 0.7076446280991735
+    }
+  }
+}

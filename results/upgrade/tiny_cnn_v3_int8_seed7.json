@@ -1,0 +1,30 @@
+{
+  "description": "Tiny CNN v3 after post-training static int8 quantization (fbgemm), flip-TTA",
+  "tuning_on_publictest": {
+    "public_ferplus_acc_tta_after_quantization": 0.8493
+  },
+  "private": {
+    "accuracy": 0.6888030888030888,
+    "macro_f1": 0.6449242681921287,
+    "per_class_f1": {
+      "angry": 0.6352941176470588,
+      "happy": 0.9127743387732132,
+      "sad": 0.4123957091775924,
+      "neutral": 0.6192329071706504
+    }
+  },
+  "private_ferplus": {
+    "accuracy": 0.8532859680284192,
+    "macro_f1": 0.8152151514145352,
+    "per_class_f1": {
+      "angry": 0.8244766505636071,
+      "happy": 0.934640522875817,
+      "sad": 0.6368563685636857,
+      "neutral": 0.8648870636550308
+    }
+  },
+  "size_bytes": 151677,
+  "latency_ms": 1.3554499892052263,
+  "train_seconds": null,
+  "latency_note": "same network as v2; timed side by side with v2 the difference was within noise, so v2's quiet-machine time is used"
+}

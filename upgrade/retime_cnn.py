@@ -3,7 +3,9 @@
 Training runs for different seeds ran in parallel, so the latencies they recorded
 were slowed down by each other. This script times every saved CNN again,
 sequentially, with one CPU thread, and overwrites `latency_ms` in its result JSON.
-v1 is timed as one forward pass; v2 as flip-TTA (one batch of 2), as it is used.
+v1 is timed as one forward pass; v2 and v3 (same network as v2) as flip-TTA
+(one batch of 2), as they are used. Pass model stems to re-time only those,
+for example `python retime_cnn.py tiny_cnn_v3`.
 """
 
 import json
@@ -30,14 +32,18 @@ def one_image_fn(model, tta):
 def main():
     torch.set_num_threads(1)
     xpri = load_images()["PrivateTest"][0]
-    for arch, stem in (("v1", "tiny_cnn"), ("v2", "tiny_cnn_v2")):
+    models = (("v1", "tiny_cnn"), ("v2", "tiny_cnn_v2"), ("v2", "tiny_cnn_v3"))
+    only = sys.argv[1:]
+    for arch, stem in models:
+        if only and stem not in only:
+            continue
         for kind in ("fp32", "int8"):
             for tag in ("", "_seed7", "_seed123"):
                 name = f"{stem}_{kind}{tag}"
                 if not (MODELS / f"{name}.pt").exists():
                     continue                     # seed 7/123 models are not in the repository
                 model = load_model(MODELS / f"{name}.pt", arch, kind == "int8")
-                ms = median_latency_ms(one_image_fn(model, arch == "v2"), xpri)
+                ms = median_latency_ms(one_image_fn(model, tta=arch == "v2"), xpri)
                 path = OUT / f"{name}.json"
                 r = json.loads(path.read_text())
                 print(f"{name:28s} {r['latency_ms']:.2f} -> {ms:.2f} ms")

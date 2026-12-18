@@ -13,8 +13,9 @@ Real-time facial expression recognition from a webcam with the tiny int8 CNN.
 Nothing is recorded or saved: every frame is processed in memory and discarded.
 
 Usage (from the repository root):
-    python src/live_webcam.py                       # webcam 0, int8 v2 model
+    python src/live_webcam.py                       # webcam 0, int8 v3 model (FER+ labels)
     python src/live_webcam.py --camera 1
+    python src/live_webcam.py --model models/upgrade/tiny_cnn_v2_int8.pt   # v2, original labels
     python src/live_webcam.py --model models/upgrade/tiny_cnn_int8.pt --arch v1
     python src/live_webcam.py --image photo.jpg     # one still image instead of the webcam
 Press q or Esc to quit.
@@ -125,8 +126,8 @@ def process(frame, model, detector, smoother, threshold):
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("--model", default=str(ROOT / "models/upgrade/tiny_cnn_v2_int8.pt"))
-    ap.add_argument("--arch", choices=["v1", "v2"], default="v2")
+    ap.add_argument("--model", default=str(ROOT / "models/upgrade/tiny_cnn_v3_int8.pt"))
+    ap.add_argument("--arch", choices=["v1", "v2"], default="v2", help="network: v1, or v2 (also used by v3)")
     ap.add_argument("--float", action="store_true", help="the model file is float32, not int8")
     ap.add_argument("--camera", type=int, default=0)
     ap.add_argument("--threshold", type=float, default=0.45, help="below this, show 'uncertain'")
